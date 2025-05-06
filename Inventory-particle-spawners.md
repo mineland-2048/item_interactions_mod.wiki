@@ -76,6 +76,19 @@ Example:
 
 ***
 
+# Quick debugging notes:
+
+## logs
+If your pack has any errors, you'll be notified about them via a pop up. These can be found in the logs and will most of the time contain the issue. 
+
+![Json and particle error](https://github.com/user-attachments/assets/4e59b699-dfbf-489c-acd9-7d2026b1e21a)
+
+
+## Don't use `particles/` or `.json` in the paths
+
+Do *NOT* start the paths to particles with "particles/" nor end with the ".json" extension for it. These are not required. Trust me I've done it a lot while developing, and it can be a bit of a pain if you don't get used to it. 
+
+If you do that, the logs will say so and tell you to correct it
 
 
 
