@@ -5,5 +5,5 @@ This mod adds small animations to picked up items in the inventory, as well as e
 ![Item interactions mod preview](https://github.com/user-attachments/assets/8fb0e913-2da3-4b84-86a9-72ff1b81817d)
 
 
-Click here to go to the [Creating Inventory particle spawners](https://github.com/mineland-2048/item_interactions_mod/wiki/Creating-Inventory-particle-spawners) page
+Click here to go to the [Creating Inventory particle spawners](https://github.com/mineland-2048/item_interactions_mod/wiki/Inventory-particle-spawners) page
 
