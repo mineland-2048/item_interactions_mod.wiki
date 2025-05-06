@@ -40,7 +40,7 @@ If a particle is found with no id, it will throw a warning. More information abo
 
 - `use`
 
-An event can be either an `Object` or a string with the name of another event to use. They can also inherit the properties of other events if you set the `use` parameter in them.
+An event can be either an `Object` or a string with the name of another event to use. They can also inherit the properties of other events if you set the `use` parameter in them, which include attributes, intervals and particles.
 
 Example:
 ```json
@@ -62,6 +62,7 @@ Example:
 }
 ```
 
+(note that setting `particles` will override all of the inherited particles)
 
 ## Particles
 
