@@ -72,7 +72,7 @@ In the mod, event defined particles are called Particle Instances. They are just
 
 - `id`
 
-This is the location of a particle in the game defined as `namespace:path`. 
+This is the location of a particle in the game defined as `namespace:path`. It's required for the particle to work.
 
 The mod will look into `assets/[namespace]/particles` for these, so you can use vanilla particles or define more particles that are able to be used by the gui only. 
 
