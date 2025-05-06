@@ -1,4 +1,4 @@
-All particles can be set and inherit parameters.
+Spawners, events and particles are make use of attributes to set their look and behavior. 
 
 # Attributes list
 
