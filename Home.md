@@ -4,6 +4,7 @@ This mod adds small animations to picked up items in the inventory, as well as e
 
 ![Item interactions mod preview](https://github.com/user-attachments/assets/8fb0e913-2da3-4b84-86a9-72ff1b81817d)
 
+These can be disabled in the mod settings if you only want the animations (needs mod menu on fabric)
 ### Resources to start developing packs
 Start with [Creating Inventory particle spawners](https://github.com/mineland-2048/item_interactions_mod/wiki/Inventory-particle-spawners)
 
