@@ -2,6 +2,51 @@ All particles can be set and inherit parameters.
 
 # Attributes list
 
+
+Default values:
+```json
+{
+  "attributes": {
+    "x": 0.0,
+    "y": 0.0,
+    
+    "speedX": 0.0,
+    "speedY": 0.0,
+    
+    "accelerationX": 0.0,
+    "accelerationY": 0.0,
+    
+    "frictionX": 1.0,
+    "frictionY": 1.0,
+    
+    "color_start": "#FFFFFFFF",
+    "color_end": "#FFFFFFFF",
+    
+    "duration": 20,
+    "count": 1
+  },
+  "attributes_variance": {
+    "x": 0.0,
+    "y": 0.0,
+    
+    "speedX": 0.0,
+    "speedY": 0.0,
+    
+    "accelerationX": 0.0,
+    "accelerationY": 0.0,
+    
+    "frictionX": 0.0,
+    "frictionY": 0.0,
+    
+    "color_start": "#00000000",
+    "color_end": "#00000000",
+    
+    "duration": 0,
+    "count": 0
+  }
+}
+```
+
 ## Position
 `x`: Horizontal position
 
@@ -39,8 +84,9 @@ Friction goes from 1.0 to 0.0. **The lower the friction value, the more resistan
 
 `color_end`: Final tint of the particle.
 
-Can be an `int` or an `#AARRGGBB` color. 
-`#AARRGGBB` is Alpha, Red, Green, Blue
+Can be an `int` or an `#AARRGGBB` color, with #AARRGGBB` being Alpha, Red, Green and Blue.
+
+If `color_end` is left out, it will be set to use the value of `color_start`.
 
 ## Others
 
