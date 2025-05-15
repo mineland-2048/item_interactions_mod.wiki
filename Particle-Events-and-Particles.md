@@ -17,8 +17,7 @@ Its self explanatory when they're fired.
 ### Attributes
 - `attributes`
 - `attributes_variance`
-attributes and attributes_variance are Objects as defined in [the attributes section](https://github.com/mineland-2048/item_interactions_mod/
-wiki/Attributes).
+attributes and attributes_variance are Objects as defined in [the attributes section](https://github.com/mineland-2048/item_interactions_mod/wiki/Attributes)
 
 They inherit the parent's attributes, but can be overridden by setting each one. It's not necessary to define every single attribute again if you just want to modify a few values. 
 
